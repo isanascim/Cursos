@@ -1,0 +1,338 @@
+body{
+    background-color:#120924;
+    color:#ffffff;
+    font-family:system-ui,sans-serif;
+    margin:20px;
+}
+
+
+.site-topo{
+    text-align:center;
+    background-color:#1e123c;
+    border-radius:15px;
+    padding:30px 10px;
+    position:relative;
+    overflow:hidden;
+}
+
+.site-topo::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:url(image/galaxia.jpg);
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    opacity:.2;
+    z-index:-1;
+}
+
+.site-topo h1{
+    color:#9d4edd;
+    margin-bottom:10px;
+}
+
+.site-topo h2{
+    color:#cbb2ff;
+    margin-top:0;
+}
+
+hr{
+    border:none;
+    height:1px;
+    background:#3c2a70;
+    margin:30px 0;
+}
+
+
+.principal{
+
+    display:grid;
+
+    grid-template-columns:230px 1fr 220px;
+
+    gap:20px;
+
+    align-items:start;
+
+}
+
+.menu-lateral{
+
+    background:#9d4edd;
+
+    border-radius:10px;
+
+    padding:20px 0;
+
+}
+
+.menu-lateral a{
+
+    display:block;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    padding:18px 25px;
+
+    transition:.3s;
+
+}
+
+.menu-lateral a:hover{
+
+    background:#cbb2ff;
+
+    color:#3c2a70;
+
+}
+
+.conteudo{
+
+    background:#1e123c;
+
+    border-radius:10px;
+
+    padding:20px;
+
+    min-height:260px;
+
+}
+
+.conteudo h2{
+
+    color:#9d4edd;
+
+    margin-top:0;
+
+}
+
+.conteudo p{
+
+    line-height:1.7;
+
+    text-align:justify;
+
+}
+
+.anuncios{
+
+    display:grid;
+
+    gap:15px;
+
+}
+
+.anuncio{
+
+    background:#1e123c;
+
+    border:2px solid #3c2a70;
+
+    border-radius:10px;
+
+    padding:15px;
+
+}
+
+.anuncio h3{
+
+    color:#9d4edd;
+
+    margin-top:0;
+
+}
+
+
+
+.lancamentos{
+
+    margin-top:40px;
+
+    text-align:center;
+
+}
+
+.lancamentos h2{
+
+    color:#cbb2ff;
+
+    margin-bottom:25px;
+
+}
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,180px);
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.titulo{
+
+    display:grid;
+
+    gap:12px;
+
+    justify-items:center;
+
+    font-weight:bold;
+
+}
+
+.card{
+
+    width:180px;
+
+    height:270px;
+
+    border-radius:8px;
+
+    border:4px solid #3c2a70;
+
+    background-position:center;
+
+    background-size:cover;
+
+    background-repeat:no-repeat;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:scale(1.05);
+
+    border-color:#9d4edd;
+
+}
+
+
+
+.inscricao{
+
+    background:#1e123c;
+
+    border-radius:10px;
+
+    padding:30px;
+
+    text-align:center;
+
+}
+
+.inscricao h2{
+
+    color:#9d4edd;
+
+}
+
+.inscricao form{
+
+    display:grid;
+
+    gap:15px;
+
+    max-width:500px;
+
+    margin:auto;
+
+}
+
+.inscricao input{
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:5px;
+
+}
+
+.inscricao button{
+
+    padding:12px;
+
+    background:#9d4edd;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+.inscricao button:hover{
+
+    background:#cbb2ff;
+
+    color:#3c2a70;
+
+}
+
+
+.rodape{
+
+    margin-top:30px;
+
+    background:#1e123c;
+
+    text-align:center;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+
+
+@media(max-width:1100px){
+
+    .principal{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .container{
+
+        grid-template-columns:repeat(2,180px);
+
+    }
+
+}
+
+@media(max-width:650px){
+
+    .container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+.topo{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.topo a{
+    text-decoration:none;
+    color:white;
+    font-weight:bolder;
+}
+
